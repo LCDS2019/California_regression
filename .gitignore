@@ -1,0 +1,51 @@
+# Ambientes virtuais
+venv/
+env/
+.env
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Dependências
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Variáveis de ambiente
+.env
+*.env
+
+# Logs
+*.log
+
+# Banco de dados
+*.db
+*.sqlite3
+
+# Cobertura de testes
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
